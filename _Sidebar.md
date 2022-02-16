@@ -1,3 +1,3 @@
-## Personajes
-## Historias
-## Ciudades
+### [Personajes](Home)
+### [Historias](Acerca)
+### [Ciudades](Contactanos)
